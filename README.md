@@ -2,7 +2,7 @@
 
 # 🌐 Portfólio Profissional — Bruno Marafiga
 
-**Data Analyst | Governança da Informação & LGPD | Pesquisador OBIA/UFPR**
+**Data Analytics, BI & IA Aplicada | Projeto HarmonIA/LumIA (UFPR + Itaú) | Governança (LGPD)**
 
 [![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub%20Pages-brightgreen?logo=github)](https://brunomarafiga.github.io/portfolio/)
 [![Tailwind CSS](https://img.shields.io/badge/Style-Tailwind%20CSS-38B2AC?logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
@@ -15,7 +15,7 @@
 
 ## 📌 Sobre Este Repositório
 
-Este repositório contém o código-fonte do portfólio web interativo de **Bruno Marafiga**. A aplicação foi projetada para apresentar de forma dinâmica, elegante e acessível os projetos desenvolvidos em Ciência de Dados, Inteligência Artificial (OBIA/UFPR), Automações Acadêmicas e Governança Documental/LGPD na Universidade Federal do Paraná (UFPR).
+Este repositório contém o código-fonte do portfólio web interativo de **Bruno Marafiga**. A aplicação apresenta os projetos desenvolvidos em Análise de Dados, Business Intelligence, Inteligência Artificial (**Projeto HarmonIA/LumIA — UFPR + Banco Itaú**, além de pesquisa prévia PIBIC no OBIA/UFPR), Automações Acadêmicas (PROGRAD/COAPPE) e Governança Documental/LGPD na Universidade Federal do Paraná (UFPR).
 
 ---
 
